@@ -1,0 +1,21 @@
+[package]
+name = "mlops-rs"
+version = "0.1.0"
+edition = "2021"\n
+[dependencies]
+actix-web = "4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+anyhow = "1.0"
+uuid = { version = "1", features = ["v4"] }
+async-trait = "0.1"
+bytes = "1"
+tracing = "0.1"
+thiserror = "1.0"
+
+[dev-dependencies]
+reqwest = { version = "0.11", features = ["json", "multipart", "tls"] }
+actix-rt = "2"
+
+[workspace]
